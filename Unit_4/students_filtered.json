@@ -1,0 +1,94 @@
+{
+    "generated_on": "2026-12-18 00:12:21",
+    "threshold": 70,
+    "summary": {
+        "total_records": 12,
+        "mean_score": 75.25,
+        "min_score": 48.0,
+        "max_score": 95.0,
+        "by_branch": {
+            "CE": {
+                "count": 2,
+                "mean": 57.0,
+                "min": 48.0,
+                "max": 66.0
+            },
+            "CSE": {
+                "count": 4,
+                "mean": 88.0,
+                "min": 77.0,
+                "max": 95.0
+            },
+            "ECE": {
+                "count": 3,
+                "mean": 74.67,
+                "min": 69.0,
+                "max": 81.0
+            },
+            "ME": {
+                "count": 3,
+                "mean": 71.0,
+                "min": 59.0,
+                "max": 83.0
+            }
+        }
+    },
+    "records": [
+        {
+            "ID": 11,
+            "Name": "Nikhil Jain",
+            "Branch": "CSE",
+            "Score": 95.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 4,
+            "Name": "Sneha Reddy",
+            "Branch": "CSE",
+            "Score": 92.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 1,
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 88.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 12,
+            "Name": "Tanvi Bhatt",
+            "Branch": "ME",
+            "Score": 83.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 6,
+            "Name": "Ananya Das",
+            "Branch": "ECE",
+            "Score": 81.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 8,
+            "Name": "Meera Iyer",
+            "Branch": "CSE",
+            "Score": 77.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 2,
+            "Name": "Isha Patel",
+            "Branch": "ECE",
+            "Score": 74.0,
+            "Status": "Active"
+        },
+        {
+            "ID": 7,
+            "Name": "Kabir Khan",
+            "Branch": "ME",
+            "Score": 71.0,
+            "Status": "Active"
+        }
+    ]
+}

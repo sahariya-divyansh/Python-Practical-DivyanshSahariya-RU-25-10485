@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="70" count="8">
+    <student id="11">
+        <name>Nikhil Jain</name>
+        <branch>CSE</branch>
+        <score>95.0</score>
+        <status>Active</status>
+    </student>
+    <student id="4">
+        <name>Sneha Reddy</name>
+        <branch>CSE</branch>
+        <score>92.0</score>
+        <status>Active</status>
+    </student>
+    <student id="1">
+        <name>Aarav Sharma</name>
+        <branch>CSE</branch>
+        <score>88.0</score>
+        <status>Active</status>
+    </student>
+    <student id="12">
+        <name>Tanvi Bhatt</name>
+        <branch>ME</branch>
+        <score>83.0</score>
+        <status>Active</status>
+    </student>
+    <student id="6">
+        <name>Ananya Das</name>
+        <branch>ECE</branch>
+        <score>81.0</score>
+        <status>Active</status>
+    </student>
+    <student id="8">
+        <name>Meera Iyer</name>
+        <branch>CSE</branch>
+        <score>77.0</score>
+        <status>Active</status>
+    </student>
+    <student id="2">
+        <name>Isha Patel</name>
+        <branch>ECE</branch>
+        <score>74.0</score>
+        <status>Active</status>
+    </student>
+    <student id="7">
+        <name>Kabir Khan</name>
+        <branch>ME</branch>
+        <score>71.0</score>
+        <status>Active</status>
+    </student>
+    <summary>
+        <branch name="CE" count="2" mean="57.0" min="48.0" max="66.0" />
+        <branch name="CSE" count="4" mean="88.0" min="77.0" max="95.0" />
+        <branch name="ECE" count="3" mean="74.67" min="69.0" max="81.0" />
+        <branch name="ME" count="3" mean="71.0" min="59.0" max="83.0" />
+    </summary>
+</students>

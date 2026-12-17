@@ -1,0 +1,31 @@
+==================================================
+          SERVER LOG ANALYSIS REPORT
+==================================================
+Log file      : server.log
+Generated on  : 18-12-2026 00:12:21
+
+Total lines      : 25
+Total words      : 177
+Total characters : 1457
+
+Severity levels:
+  INFO    :  16  ( 64.0%)  ################
+  WARNING :   2  (  8.0%)  ##
+  ERROR   :   7  ( 28.0%)  #######
+
+Top 5 most frequent words:
+  1. user         12
+  2. database     8
+  3. connection   8
+  4. login        5
+  5. admin        4
+
+Error entries:
+  - 2026-12-15 09:08:32 [ERROR] Failed to load config file
+  - 2026-12-15 09:13:26 [ERROR] User login failed for user guest
+  - 2026-12-15 09:14:01 [ERROR] Database connection timeout
+  - 2026-12-15 09:16:00 [ERROR] Database connection timeout
+  - 2026-12-15 09:21:00 [ERROR] User login failed for user guest
+  - 2026-12-15 09:31:04 [ERROR] Payment service returned 500 error
+  - 2026-12-15 09:41:46 [ERROR] Database connection timeout
+==================================================
